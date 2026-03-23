@@ -1,0 +1,99 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include overview-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .title-h2 {
+    font-size: 35px;
+  }
+  .title-h3 {
+    font-size: 28px;
+  }
+  @include overview-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+//   @include overview-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  .title-h2 {
+    font-size: 30px;
+  }
+  .title-h3 {
+    font-size: 24px;
+  }
+  .para {
+    font-size: 16px;
+    &.big {
+      font-size: 20px;
+    }
+    &.sm {
+      letter-spacing: 1px;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .title-h2 {
+    font-size: 28px;
+  }
+  .title-h3 {
+    font-size: 20px;
+  }
+  @include overview-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include overview-md-lg;
+  @include detail-md-lg;
+}
+// 800px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  @include detail-sm-md;
+}
+// 650px
+@include sm-md-extra {
+//   @include overview-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .title-h2 {
+    font-size: 20px;
+    letter-spacing: 0.5px;
+  }
+  .title-h3 {
+    font-size: 18px;
+    letter-spacing: 0.5px;
+  }
+  .title-h6 {
+    letter-spacing: 0.75px;
+  }
+  .para {
+    font-size: 14px;
+    &.big {
+      font-size: 18px;
+      letter-spacing: 0.5px;
+    }
+    &.sm {
+      letter-spacing: 0.5px;
+      font-size: 12px;
+    }
+  }
+  @include overview-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+//   @include overview-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include overview-xxxsm-xxsm;
+}
